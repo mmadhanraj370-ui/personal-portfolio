@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../java script"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "project.2"
+	}
+}

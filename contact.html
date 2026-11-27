@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Madhan Raj about web development, projects, or collaboration.">
+    <title>Contact | Madhan Raj</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo">Portfolio.</a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="section contact" id="main-content">
+        <h1 class="section-title">Contact <span>Me</span></h1>
+        <p class="page-intro">Have a question or an idea? Write a message below.</p>
+        <form id="contactForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Madhan Raj" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Your message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+        <p class="form-note">This demo form is not connected to an inbox yet, so messages are not sent.</p>
+    </main>
+    <footer><p>© 2026 Madhan Raj | Personal Portfolio</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
